@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="LivreFin — organize suas dívidas e conquiste sua liberdade financeira.">
-  <title>LivreFin | Dashboard financeiro</title>
+  <title>LivreFin | Painel financeiro</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -31,7 +31,7 @@
           <span class="brand-mark">L</span>
           <span class="text-xl font-extrabold tracking-tight">Livre<span class="text-brand-400">Fin</span></span>
         </a>
-        <span class="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-300 lg:hidden">Painel</span>
+        <span class="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-300 lg:hidden">Painel financeiro</span>
       </div>
       <div class="hidden px-6 pb-3 pt-8 text-xs font-semibold uppercase tracking-widest text-slate-500 lg:block">Menu principal</div>
       <nav class="flex gap-2 overflow-x-auto px-4 pb-4 lg:flex-col lg:overflow-visible" aria-label="Navegação principal">
@@ -63,7 +63,7 @@
         </div>
         <div class="flex items-center gap-3">
           <button class="icon-button" aria-label="Notificações">♧<span class="notification-dot"></span></button>
-          <button class="hidden rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-slate-700 sm:inline-flex">Relatório mensal <span class="ml-2">↓</span></button>
+          <button class="hidden rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-slate-700 sm:inline-flex">Baixar relatório <span class="ml-2">↓</span></button>
           <div class="avatar avatar-light">GM</div>
         </div>
       </header>
@@ -105,14 +105,14 @@
                 <div class="mt-3 flex justify-between text-xs text-slate-400"><span>R$ 0</span><span>Meta: quitar R$ 16.800</span></div>
               </div>
               <div class="rounded-2xl bg-emerald-50 px-5 py-4 sm:min-w-40">
-                <div class="text-xs font-semibold uppercase tracking-wide text-emerald-700">Total quitado</div>
+                <div class="text-xs font-semibold uppercase tracking-wide text-emerald-700">Total pago</div>
                 <div class="mt-1 text-xl font-bold text-emerald-800">R$ 4.320</div>
                 <div class="mt-1 text-xs text-emerald-700">de R$ 16.800,00</div>
               </div>
             </div>
             <div class="mt-7 border-t border-slate-100 pt-5">
-              <div class="flex flex-wrap items-center justify-between gap-2"><span class="text-sm font-semibold text-slate-700">Seu próximo objetivo</span><span class="text-xs text-slate-500">Quitar a dívida do Cartão Aurora</span></div>
-              <div class="mt-3 flex items-center gap-3"><div class="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-100 text-lg">🎯</div><div class="min-w-0 flex-1"><div class="text-sm font-semibold text-brand-950">Foco na próxima conquista</div><div class="text-xs text-slate-500">Mantenha os pagamentos em dia e acompanhe seu progresso.</div></div></div>
+              <div class="flex flex-wrap items-center justify-between gap-2"><span class="text-sm font-semibold text-slate-700">Sua próxima meta</span><span class="text-xs text-slate-500">Quitar a dívida do Cartão Aurora</span></div>
+              <div class="mt-3 flex items-center gap-3"><div class="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-100 text-lg">🎯</div><div class="min-w-0 flex-1"><div class="text-sm font-semibold text-brand-950">Sua próxima conquista</div><div class="text-xs text-slate-500">Mantenha os pagamentos em dia e acompanhe seu progresso.</div></div></div>
             </div>
           </article>
 
@@ -131,7 +131,7 @@
             <div><h2 class="section-title">Minhas dívidas</h2><p class="mt-1 text-sm text-slate-500">Acompanhe seus compromissos em um só lugar.</p></div>
             <a href="#" class="text-sm font-semibold text-emerald-700 hover:text-emerald-800">Ver todas as dívidas →</a>
           </div>
-          <div class="mt-5 overflow-x-auto">
+          <div class="mt-5 hidden overflow-x-auto sm:block">
             <table class="w-full min-w-[620px] text-left">
               <thead><tr class="table-head"><th>Credor</th><th>Vencimento</th><th>Valor</th><th>Situação</th><th></th></tr></thead>
               <tbody>
@@ -140,6 +140,20 @@
                 <tr class="table-row"><td><div class="flex items-center gap-3"><span class="creditor-icon bg-amber-50 text-amber-700">L</span><span><strong>Loja Central</strong><small>Compra parcelada</small></span></div></td><td>22 dez 2026</td><td class="font-semibold text-brand-950">R$ 320,00</td><td><span class="tag tag-success">Em dia</span></td><td class="text-right text-slate-400">•••</td></tr>
               </tbody>
             </table>
+          </div>
+          <div class="mt-5 space-y-3 sm:hidden">
+            <article class="rounded-xl border border-slate-100 p-3">
+              <div class="flex items-center gap-3"><span class="creditor-icon bg-blue-50 text-blue-700">A</span><div class="min-w-0 flex-1"><strong class="block text-sm text-brand-950">Banco Aurora</strong><small class="text-xs text-slate-400">Cartão de crédito</small></div><span class="tag tag-warning">A vencer</span></div>
+              <div class="mt-3 grid grid-cols-2 gap-2 border-t border-slate-100 pt-3"><div><span class="block text-[10px] text-slate-400">Vencimento</span><strong class="text-xs text-slate-700">12 dez 2026</strong></div><div><span class="block text-[10px] text-slate-400">Valor</span><strong class="text-xs text-brand-950">R$ 2.450,00</strong></div></div>
+            </article>
+            <article class="rounded-xl border border-slate-100 p-3">
+              <div class="flex items-center gap-3"><span class="creditor-icon bg-violet-50 text-violet-700">C</span><div class="min-w-0 flex-1"><strong class="block text-sm text-brand-950">CrediMais</strong><small class="text-xs text-slate-400">Empréstimo pessoal</small></div><span class="tag tag-success">Em dia</span></div>
+              <div class="mt-3 grid grid-cols-2 gap-2 border-t border-slate-100 pt-3"><div><span class="block text-[10px] text-slate-400">Vencimento</span><strong class="text-xs text-slate-700">18 dez 2026</strong></div><div><span class="block text-[10px] text-slate-400">Valor</span><strong class="text-xs text-brand-950">R$ 680,00</strong></div></div>
+            </article>
+            <article class="rounded-xl border border-slate-100 p-3">
+              <div class="flex items-center gap-3"><span class="creditor-icon bg-amber-50 text-amber-700">L</span><div class="min-w-0 flex-1"><strong class="block text-sm text-brand-950">Loja Central</strong><small class="text-xs text-slate-400">Compra parcelada</small></div><span class="tag tag-success">Em dia</span></div>
+              <div class="mt-3 grid grid-cols-2 gap-2 border-t border-slate-100 pt-3"><div><span class="block text-[10px] text-slate-400">Vencimento</span><strong class="text-xs text-slate-700">22 dez 2026</strong></div><div><span class="block text-[10px] text-slate-400">Valor</span><strong class="text-xs text-brand-950">R$ 320,00</strong></div></div>
+            </article>
           </div>
         </section>
         <footer class="flex flex-col gap-2 border-t border-slate-200 pt-5 text-xs text-slate-400 sm:flex-row sm:justify-between">
